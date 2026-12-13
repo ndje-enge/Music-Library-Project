@@ -4,7 +4,7 @@
   <strong>A modern and interactive music player application built with React</strong>
 </p>
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Features](#features)
@@ -15,7 +15,7 @@
 - [Team Collaboration](#team-collaboration)
 - [Available Scripts](#available-scripts)
 
-## 🎯 Overview
+## Overview
 
 Music Library is an interactive web application that allows users to manage and listen to their favorite music. This project provides an intuitive and modern interface for browsing songs, creating playlists, and enjoying a seamless audio playback experience.
 
@@ -23,7 +23,7 @@ Music Library is an interactive web application that allows users to manage and 
   <img src="Visu.png" alt="Music Library Interface" width="800"/>
 </p>
 
-## ✨ Features
+## Features
 
 - **Music Player**: Full-featured audio player with play/pause, next/previous controls
 - **Music Library**: Browse and manage your entire music collection
@@ -34,7 +34,7 @@ Music Library is an interactive web application that allows users to manage and 
 - **Responsive Design**: Optimized for all screen sizes
 - **Modern UI**: Clean and intuitive user interface with smooth animations
 
-## 🛠️ Technologies
+## Technologies
 
 This project is built with the following technologies:
 
@@ -44,7 +44,7 @@ This project is built with the following technologies:
 - **FontAwesome** - Icon library for UI elements
 - **HTML5 Audio API** - For audio playback functionality
 
-## 📦 Installation
+## Installation
 
 Follow these steps to set up the project locally:
 
@@ -68,7 +68,7 @@ Follow these steps to set up the project locally:
    
    Navigate to [http://localhost:3000](http://localhost:3000) to view the application
 
-## 🚀 Usage
+## Usage
 
 1. **Browse Music**: Click on the library icon to view all available songs
 2. **Search Songs**: Use the search bar to filter songs by name
@@ -76,7 +76,7 @@ Follow these steps to set up the project locally:
 4. **Create Playlists**: Use the playlist feature to organize your favorite tracks
 5. **Control Playback**: Use the player controls to play, pause, skip, or adjust the playback progress
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Music_Library/
@@ -98,7 +98,7 @@ This project was developed as a team of 4 members using agile methodologies:
 - **Version Control**: Git for collaborative development and conflict-free updates
 - **Code Reviews**: Regular peer reviews to ensure code quality
 
-## 📜 Available Scripts
+## Available Scripts
 
 In the project directory, you can run:
 
@@ -118,13 +118,6 @@ The build is optimized and minified for best performance.
 
 ### `npm run eject`
 
-**Note: This is a one-way operation!**
 
 Ejects from Create React App to have full control over configuration files.
-
-## 📚 Learn More
-
-- [Create React App Documentation](https://facebook.github.io/create-react-app/docs/getting-started)
-- [React Documentation](https://reactjs.org/)
-- [React Router Documentation](https://reactrouter.com/)
 
